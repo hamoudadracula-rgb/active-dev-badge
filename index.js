@@ -111,7 +111,7 @@ const rest = new REST({ version: '10' }).setToken(TOKEN);
             name: '⚡ Quick Links', 
             value: `
             🔗 [Developer Portal](https://discord.com/developers/applications)
-            📚 [Our website](https://roxy-selfbot.vercel.app/)
+            📚 [Our website](https://twinmoon.netlify.app)
             💡 [Support Server](https://discord.gg/hZf4j8GzzK)
             `, 
             inline: true 
